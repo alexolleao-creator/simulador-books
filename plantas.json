@@ -2691,6 +2691,80 @@
    "mbNuvem": 7
   },
   {
+   "n": "Novo Mundo Guilherme Giorgi",
+   "z": "Leste",
+   "b": "Vila Formosa",
+   "tab": [
+    "Novo Mundo Guilherme Giorgi"
+   ],
+   "book": "NOVO MUNDO GUILHERME GIORGI.pdf",
+   "mb": 16.3,
+   "plantas": [
+    {
+     "img": "novo-mundo-guilherme-giorgi/p35.jpg",
+     "a": [
+      27.89
+     ],
+     "d": 1,
+     "s": false,
+     "t": true,
+     "nuvem": "p-novo-mundo-guilherme-giorgi-p35.jpg"
+    },
+    {
+     "img": "novo-mundo-guilherme-giorgi/p36.jpg",
+     "a": [
+      32.62
+     ],
+     "d": 2,
+     "s": false,
+     "t": false,
+     "nuvem": "p-novo-mundo-guilherme-giorgi-p36.jpg"
+    },
+    {
+     "img": "novo-mundo-guilherme-giorgi/p37.jpg",
+     "a": [
+      38.95
+     ],
+     "d": 2,
+     "s": false,
+     "t": true,
+     "nuvem": "p-novo-mundo-guilherme-giorgi-p37.jpg"
+    },
+    {
+     "img": "novo-mundo-guilherme-giorgi/p38.jpg",
+     "a": [
+      42.22
+     ],
+     "d": 2,
+     "s": false,
+     "t": true,
+     "nuvem": "p-novo-mundo-guilherme-giorgi-p38.jpg"
+    },
+    {
+     "img": "novo-mundo-guilherme-giorgi/p39.jpg",
+     "a": [
+      44.08
+     ],
+     "d": 2,
+     "s": false,
+     "t": true,
+     "nuvem": "p-novo-mundo-guilherme-giorgi-p39.jpg"
+    },
+    {
+     "img": "novo-mundo-guilherme-giorgi/p40.jpg",
+     "a": [
+      51.6
+     ],
+     "d": 2,
+     "s": true,
+     "t": true,
+     "nuvem": "p-novo-mundo-guilherme-giorgi-p40.jpg"
+    }
+   ],
+   "bookNuvem": "b-novo-mundo-guilherme-giorgi.pdf",
+   "mbNuvem": 10.1
+  },
+  {
    "n": "Parque das Nações Granja Julieta",
    "z": "Sul",
    "b": "Granja Julieta",
