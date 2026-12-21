@@ -1742,6 +1742,60 @@
    "mbNuvem": 5.3
   },
   {
+   "n": "Lyne Santo Amaro",
+   "z": "Sul",
+   "b": "Santo Amaro",
+   "tab": [
+    "Lyne Santo Amaro"
+   ],
+   "book": "LYNE SANTO AMARO.pdf",
+   "mb": 11.7,
+   "plantas": [
+    {
+     "img": "lyne-santo-amaro/p35.jpg",
+     "a": [
+      36.8
+     ],
+     "d": 2,
+     "s": false,
+     "t": true,
+     "nuvem": "p-lyne-santo-amaro-p35.jpg"
+    },
+    {
+     "img": "lyne-santo-amaro/p36.jpg",
+     "a": [
+      36.95
+     ],
+     "d": 2,
+     "s": false,
+     "t": true,
+     "nuvem": "p-lyne-santo-amaro-p36.jpg"
+    },
+    {
+     "img": "lyne-santo-amaro/p37.jpg",
+     "a": [
+      37.86
+     ],
+     "d": 2,
+     "s": false,
+     "t": true,
+     "nuvem": "p-lyne-santo-amaro-p37.jpg"
+    },
+    {
+     "img": "lyne-santo-amaro/p38.jpg",
+     "a": [
+      52.64
+     ],
+     "d": 2,
+     "s": true,
+     "t": true,
+     "nuvem": "p-lyne-santo-amaro-p38.jpg"
+    }
+   ],
+   "bookNuvem": "b-lyne-santo-amaro.pdf",
+   "mbNuvem": 9.9
+  },
+  {
    "n": "Marco Freguesia",
    "z": "Norte",
    "b": "Freguesia do Ó",
